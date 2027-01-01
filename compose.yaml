@@ -1,0 +1,9 @@
+
+services:
+  firevy:
+    build: .
+    image: firevy-website:v1
+    container_name: firevy-container
+    ports:
+      - "8090:80"
+    restart: unless-stopped
